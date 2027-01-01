@@ -41,7 +41,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: shivammathur/setup-php@d52fc211a0436f8839a587b3b5b8efddab4744ea
+      - uses: shivammathur/setup-php@139ba38ce618c2fcadb5d47ff23e501cff98ed19
         with:
           php-version: ${{ matrix.php }}
           extensions: dom, libxml, mysqli
